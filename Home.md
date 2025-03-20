@@ -175,5 +175,4 @@ For questions or feedback, please contact the project maintainers via GitHub iss
 Happy coding! 🚗📊
 
 ---
-
-This wiki provides a structured and professional guide to your project. You can copy and paste it directly into your GitHub Wiki section. Let me know if you'd like further adjustments! 😊
+😊
