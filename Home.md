@@ -60,7 +60,7 @@ To set up the project locally, follow these steps:
 3. **Run the Script**:
    Execute the script in your R environment:
    ```R
-   source("scrape_and_analyze.R")
+   source("QueryTeam_Project.R")
    ```
 
 ---
@@ -68,7 +68,7 @@ To set up the project locally, follow these steps:
 ## **Usage**
 
 ### Running the Script
-1. Run the `scrape_and_analyze.R` script to:
+1. Run the `QueryTeam_Project.R` script to:
    - Scrape data from TheAA and Cinch.
    - Clean and transform the scraped data.
    - Generate visualizations and summary statistics.
